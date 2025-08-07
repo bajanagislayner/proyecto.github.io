@@ -1,0 +1,51 @@
+<html>
+<head>
+  <title>Formulario</title>
+</head>
+<body style="font-family:Arial, sans-serif; background:#e2ac88; padding:20px;">
+<div style="background-color: #2980b9; height: 400px; width: 1450px; border-radius: 40px; ">
+<img src="FORMULARIO.gif" height="400px" width="1450px" style=" border-radius: 40px;">
+</div>
+    <br>
+  <div style="max-width:600px; margin:auto; background:rgb(255, 255, 255); padding:30px; border-radius:20px; box-shadow:0 0 10px rgba(0,0,0,0.1);">
+    <form method="post">
+      <div style="border:1px solid #cccccc; padding:20px; border-radius:10px; margin-bottom:25px;">
+        <p style="font-weight:600; margin-bottom:6px;">Fecha de Producción</p> <input type="date" name="fecha" required style="width:100%; padding:10px; border-radius:8px; border:1px solid #ccc; margin-bottom:15px;"/>
+
+        <p style="font-weight:600; margin-bottom:6px;">Responsable</p> <input type="text" name="responsable" required placeholder="Nombre o grupo encargado" style="width:100%; padding:10px; border-radius:8px; border:1px solid #ccc; margin-bottom:15px;"/>
+      </div>
+      <div style="border:1px solid #ccc; padding:20px; border-radius:10px; margin-bottom:25px;">
+        <h3 style="color:#27ae60; margin-top:0;">Detalles del Material</h3>
+        <p style="font-weight:600; margin-bottom:6px;">Tipo de Plástico</p>
+        <select name="tipo" required
+                style="width:100%; padding:10px; border-radius:8px; border:1px solid #ccc; margin-bottom:15px;">
+          <option value="PET">PET</option>
+          <option value="HDPE">HDPE</option>
+          <option value="Polipropileno">Polipropileno</option>
+        </select>
+        <p style="font-weight:600; margin-bottom:6px;">Peso del Plástico (kg)</p>
+        <input type="number" name="peso" min="0" step="0.01" required
+               style="width:100%; padding:10px; border-radius:8px; border:1px solid #ccc; margin-bottom:15px;"/>
+      </div>
+      <div style="border:1px solid #ccc; padding:20px; border-radius:10px; margin-bottom:25px;">
+        <h3 style="color:#d35400; margin-top:0;">Producción</h3>
+        <p style="font-weight:600; margin-bottom:6px;">Cantidad de Ladrillos</p>
+        <input type="number" name="cantidad" min="0" required
+               style="width:100%; padding:10px; border-radius:8px; border:1px solid #ccc; margin-bottom:15px;"/>
+        <p style="font-weight:600; margin-bottom:6px;">Color del Ladrillo</p>
+        <input type="color" name="color" value="#ff0000" required
+               style="width: 100px; height:60px; border-radius:8px; border:1px solid #ccc; margin-bottom:15px;"/>
+      </div>
+      <div style="border:1px solid #ccc; padding:20px; border-radius:10px; margin-bottom:30px;">
+        <h3 style="color:#8e44ad; margin-top:0;">Costos</h3>
+
+        <p style="font-weight:600; margin-bottom:6px;">Costo Aproximado ($)</p>
+        <input type="number" name="costo" min="0" step="0.01" required placeholder="Ej: 100.00"
+               style="width:100%; padding:10px; border-radius:8px; border:1px solid #ccc;"/>
+      </div>
+      <input type="submit" value="ENVIAR "
+             style="width:100%; padding:14px; background:#86e439; color:#fff; font-weight:bold; font-size:16px; border:none; border-radius:10px; cursor:pointer;"/>
+    </form>
+  </div>
+</body>
+</html>
